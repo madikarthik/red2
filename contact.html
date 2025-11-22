@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Red Maple Genetics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-compact">
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="logo"></div>
+        <span>Red Maple Genetics</span>
+      </a>
+      <div class="nav-links">
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="btn ghost active">Contact</a>
+        <button class="btn ghost theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">🌙</button>
+      </div>
+      <button class="btn ghost burger" onclick="toggleMobileMenu()">☰</button>
+    </div>
+  <div class="drawer" id="mobileMenu">
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <button class="btn outline theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">🌙</button>
+  </div>
+</nav>
+
+  <section class="page-header">
+    <div class="container text-center">
+      <h1>Contact Us</h1>
+      <p class="lead">Have questions about our products or services? We're here to help. Reach out and we'll respond within 24 hours.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <h2>Get in Touch</h2>
+          <div class="contact-cards">
+            <div class="card">
+              <div class="icon-circle">📧</div>
+              <div>
+                <h3>Email</h3>
+                <a href="mailto:contact@redmaplegenetics.com">contact@redmaplegenetics.com</a>
+              </div>
+            </div>
+            <div class="card">
+              <div class="icon-circle">📞</div>
+              <div>
+                <h3>Phone</h3>
+                <a href="tel:+911234567890">+91 123 456 7890</a>
+              </div>
+            </div>
+            <div class="card">
+              <div class="icon-circle">🕐</div>
+              <div>
+                <h3>Business Hours</h3>
+                <p class="text-muted">Mon-Sat: 9:00 AM - 6:00 PM</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="icon-circle">📍</div>
+              <div>
+                <h3>Address</h3>
+                <p class="text-muted">123 Medical District, Healthcare Avenue</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card gradient-card">
+            <h3>Looking for specific products?</h3>
+            <p class="text-muted">Share your requirement in the contact form and we'll confirm stock availability, pricing, and delivery timelines. For bulk orders or standing arrangements, our team will work with you to create a customized solution.</p>
+            <ul class="feature-list">
+              <li>• Bulk order discounts available</li>
+              <li>• Standing order arrangements for hospitals</li>
+              <li>• Custom delivery schedules</li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <div class="card form-card">
+            <h2>Send us a message</h2>
+            <form id="contactForm" onsubmit="handleContactSubmit(event)">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone (optional)</label>
+                <input type="tel" id="phone" name="phone">
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn primary full-width">Send Message</button>
+              <div id="formMessage" class="form-message"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand mb-2">
+            <div class="logo"></div>
+            <span>Red Maple Genetics</span>
+          </div>
+          <p class="text-muted">Authentic medicines. Transparent partnerships. Building trust in healthcare distribution.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact Details</h3>
+          <ul class="footer-links">
+            <li>📧 contact@redmaplegenetics.com</li>
+            <li>📞 +91 123 456 7890</li>
+            <li>🕐 Mon-Sat: 9:00 AM - 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Red Maple Genetics. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="products-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

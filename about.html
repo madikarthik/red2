@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — Red Maple Genetics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-compact">
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="logo"></div>
+        <span>Red Maple Genetics</span>
+      </a>
+      <div class="nav-links">
+        <a href="products.html">Products</a>
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html" class="btn ghost">Contact</a>
+        <button class="btn ghost theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">🌙</button>
+      </div>
+      <button class="btn ghost burger" onclick="toggleMobileMenu()">☰</button>
+    </div>
+  <div class="drawer" id="mobileMenu">
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <button class="btn outline theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">🌙</button>
+  </div>
+</nav>
+
+  <section class="page-header">
+    <div class="container text-center">
+      <h1>About Red Maple Genetics</h1>
+      <p class="lead">Building trust in healthcare distribution through authentic medicines and transparent business practices.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="content-wrapper">
+        <h2>Our Story</h2>
+        <p class="text-muted">Red Maple Genetics was founded with a simple mission: to make quality medicines accessible to healthcare providers while maintaining complete transparency in every transaction. We recognized that the pharmaceutical distribution industry needed a partner that doctors and clinics could truly trust.</p>
+        <p class="text-muted">Today, we serve over 500 healthcare partners across the region, managing a carefully curated catalog of 70+ essential medicines. Our commitment to quality, transparency, and reliable supply has made us a trusted name in pharmaceutical distribution.</p>
+        <p class="text-muted">Every month, we send detailed statements to our partner doctors, ensuring complete visibility into orders, invoices, and payments. This transparency isn't just a feature—it's the foundation of how we do business.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-muted">
+    <div class="container">
+      <h2 class="text-center mb-4">Our Values</h2>
+      <div class="grid-4">
+        <div class="card">
+          <div class="icon-circle">✓</div>
+          <h3>Quality Assurance</h3>
+          <p class="text-muted">Every product is sourced from certified manufacturers and undergoes rigorous quality checks before reaching you.</p>
+        </div>
+        <div class="card">
+          <div class="icon-circle">👥</div>
+          <h3>Customer First</h3>
+          <p class="text-muted">We build long-term partnerships with healthcare providers based on trust, transparency, and exceptional service.</p>
+        </div>
+        <div class="card">
+          <div class="icon-circle">🏆</div>
+          <h3>Compliance & Certification</h3>
+          <p class="text-muted">Fully compliant with pharmaceutical regulations, maintaining all necessary licenses and certifications.</p>
+        </div>
+        <div class="card">
+          <div class="icon-circle">📈</div>
+          <h3>Continuous Improvement</h3>
+          <p class="text-muted">We constantly upgrade our systems, processes, and supply chain to serve you better.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-value">500+</div>
+          <div class="stat-label">Healthcare Partners</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">70+</div>
+          <div class="stat-label">Products in Catalog</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">10,000+</div>
+          <div class="stat-label">Orders Fulfilled</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">100%</div>
+          <div class="stat-label">Transparency</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand mb-2">
+            <div class="logo"></div>
+            <span>Red Maple Genetics</span>
+          </div>
+          <p class="text-muted">Authentic medicines. Transparent partnerships. Building trust in healthcare distribution.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact Details</h3>
+          <ul class="footer-links">
+            <li>📧 contact@redmaplegenetics.com</li>
+            <li>📞 +91 123 456 7890</li>
+            <li>🕐 Mon-Sat: 9:00 AM - 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Red Maple Genetics. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="products-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
